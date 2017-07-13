@@ -4,5 +4,5 @@ Gra była tworzona przez grupę studentów w ramach przedmiotu "Inżynieria Opro
 
 W tej wiki znajdziecie
 
-* opis gry - [Architektura](architektura.md)
-* detale implementacji ciekawszych elementów - [Implementacje](implementacje.md)
+* opis gry - [Architektura](Architektura)
+* detale implementacji ciekawszych elementów - [Implementacje](Implementacje)
